@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Julius Caesar: Rome, Stage, Empire</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Julius Caesar home">
+        <span class="brand-mark">SPQR</span>
+        <span>Caesar Archive</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#life">Life</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#stage">Real vs Play</a>
+        <a href="#after">After Death</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img src="assets/caesar-statue.webp" alt="Statue of Julius Caesar in Rome against a blue sky" />
+        <div class="hero-copy">
+          <p class="eyebrow">100 BCE - 44 BCE</p>
+          <h1 id="hero-title">Julius Caesar</h1>
+          <p>
+            Soldier, writer, reformer, dictator, and one of the most famous names in Roman history.
+            His life helped break the Roman Republic open, and Shakespeare later turned his murder
+            into a tragedy about ambition, honor, persuasion, and political chaos.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#timeline">Explore Timeline</a>
+            <a class="button ghost" href="#stage">Compare the Play</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="life" class="band parchment" aria-labelledby="life-title">
+        <div class="section-heading">
+          <p class="eyebrow">Opening Story</p>
+          <h2 id="life-title">The Life Behind the Legend</h2>
+        </div>
+
+        <div class="story-feature">
+          <figure class="story-visual">
+            <img src="assets/caesar-statue.webp" alt="Julius Caesar statue in Rome" />
+            <figcaption>Rome remembers Caesar in bronze, stone, drama, and empire.</figcaption>
+          </figure>
+          <div class="story-intro">
+            <p class="eyebrow">From Citizen to Dictator</p>
+            <h3>One life, four turning points</h3>
+            <p>
+              Caesar's story begins with an old Roman family name, grows through public ambition and
+              military conquest, and ends with a political murder that changed the future of Rome.
+            </p>
+          </div>
+        </div>
+
+        <div class="story-cards" aria-label="Caesar story highlights">
+          <article>
+            <div class="story-icon">I</div>
+            <span>100 BCE</span>
+            <h3>Born Into an Old Name</h3>
+            <p>
+              Gaius Julius Caesar was born into a patrician family with ancient prestige but limited
+              wealth. Rome was already tense with rivalry and public violence.
+            </p>
+          </article>
+          <article>
+            <div class="story-icon">II</div>
+            <span>60 BCE</span>
+            <h3>Ambition in Public Life</h3>
+            <p>
+              Caesar advanced by making alliances, speaking well, spending boldly, and joining Pompey
+              and Crassus in a powerful political partnership.
+            </p>
+          </article>
+          <article>
+            <div class="story-icon">III</div>
+            <span>58-50 BCE</span>
+            <h3>Conquest and Civil War</h3>
+            <p>
+              Victories in Gaul brought wealth, fame, and loyal soldiers. When Rome tried to limit
+              him, Caesar crossed the Rubicon and began civil war.
+            </p>
+          </article>
+          <article>
+            <div class="story-icon">IV</div>
+            <span>44 BCE</span>
+            <h3>Dictator and Target</h3>
+            <p>
+              Caesar's power grew so concentrated that opponents feared monarchy. His assassination
+              did not restore the Republic; it deepened the crisis.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="timeline" class="band dark" aria-labelledby="timeline-title">
+        <div class="section-heading">
+          <p class="eyebrow">Interactive Chronology</p>
+          <h2 id="timeline-title">Timeline of Caesar's Life</h2>
+        </div>
+        <div class="timeline-layout">
+          <div class="timeline-controls" aria-label="Timeline filters">
+            <button class="chip active" type="button" data-filter="all">All</button>
+            <button class="chip" type="button" data-filter="rise">Rise</button>
+            <button class="chip" type="button" data-filter="war">War</button>
+            <button class="chip" type="button" data-filter="fall">Fall</button>
+          </div>
+          <div class="timeline" id="timeline-list"></div>
+          <aside class="timeline-detail" id="timeline-detail" aria-live="polite">
+            <p class="eyebrow">Selected Event</p>
+            <h3>Choose a date</h3>
+            <p>Click a timeline marker to reveal why that moment mattered.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="stage" class="band marble" aria-labelledby="stage-title">
+        <div class="section-heading">
+          <p class="eyebrow">History and Drama</p>
+          <h2 id="stage-title">Real Caesar vs Shakespeare's Caesar</h2>
+        </div>
+        <div class="comparison-tabs" role="tablist" aria-label="Comparison topics">
+          <button class="tab active" type="button" data-topic="caesar">Caesar</button>
+          <button class="tab" type="button" data-topic="brutus">Brutus</button>
+          <button class="tab" type="button" data-topic="antony">Antony</button>
+          <button class="tab" type="button" data-topic="purpose">Purpose</button>
+        </div>
+        <div class="comparison-panel" id="comparison-panel"></div>
+      </section>
+
+      <section id="after" class="band parchment" aria-labelledby="after-title">
+        <div class="section-heading">
+          <p class="eyebrow">44 BCE and After</p>
+          <h2 id="after-title">What Changed After Caesar Died?</h2>
+        </div>
+        <div class="after-grid">
+          <article class="after-card" data-reveal>
+            <span class="card-number">I</span>
+            <h3>The Republic Did Not Recover</h3>
+            <p>
+              The assassins hoped Caesar's death would restore senatorial freedom. Instead, Rome
+              entered another round of civil war.
+            </p>
+          </article>
+          <article class="after-card" data-reveal>
+            <span class="card-number">II</span>
+            <h3>Caesar Became a Political Symbol</h3>
+            <p>
+              His name, funeral, will, soldiers, and adopted heir became tools for gaining authority.
+              Dead Caesar was still politically powerful.
+            </p>
+          </article>
+          <article class="after-card" data-reveal>
+            <span class="card-number">III</span>
+            <h3>Octavian Rose</h3>
+            <p>
+              Caesar's adopted heir Octavian defeated rivals and eventually became Augustus, the first
+              Roman emperor.
+            </p>
+          </article>
+        </div>
+        <div class="interactive-box">
+          <div>
+            <p class="eyebrow">Try It</p>
+            <h3>Could the conspirators save the Republic?</h3>
+            <p id="choice-result">
+              Choose what Rome should do after Caesar's assassination and see the likely historical consequence.
+            </p>
+          </div>
+          <div class="choice-buttons">
+            <button type="button" data-choice="senate">Give power back to the Senate</button>
+            <button type="button" data-choice="antony">Support Mark Antony</button>
+            <button type="button" data-choice="octavian">Follow Octavian</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="band quiz-band" aria-labelledby="quiz-title">
+        <div class="section-heading">
+          <p class="eyebrow">Quick Check</p>
+          <h2 id="quiz-title">Test Your Caesar Instinct</h2>
+        </div>
+        <div class="quiz-card">
+          <p id="quiz-question"></p>
+          <div class="quiz-options" id="quiz-options"></div>
+          <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+          <button class="button primary" type="button" id="next-question">Next Question</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Built from the Caesar source collection in this workspace: biography, Shakespeare, Roman politics,
+        archaeology, and literary criticism.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
